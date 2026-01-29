@@ -1,0 +1,8 @@
+# requirements.txt
+python-docx
+PyYAML
+latex2mathml
+mathml2omml
+matplotlib
+lxml
+requests
